@@ -1,0 +1,33 @@
+InToGitHub — Requirements Ledger
+
+IMPLEMENTED IN THIS STARTER
+- Independent Android project named InToGitHub.
+- Basic Android launcher screen.
+- Placeholder sections/buttons for account, repositories, project/files and Git operations.
+- Java and Kotlin JVM targets both set to 17.
+- GitHub Actions workflow configured for all branches ("**") and workflow_dispatch.
+- CI artifact upload step for debug APK.
+
+NOT IMPLEMENTED — REQUIRED NEXT
+- GitHub Sign In using secure OAuth/device authorization.
+- Sign Up navigation to GitHub registration.
+- List all accessible public/private repositories.
+- Repository search in a separate field.
+- Multi-select and safe bulk repository deletion.
+- Create repository.
+- Hierarchical branch/folder navigation and separate folder contents view.
+- File-type icons.
+- Search fields for project, folder/file, history and branch scopes.
+- Import a complete project from Android storage, preserving paths.
+- Add/replace/delete/rename/move files and folders.
+- Save/download project, folder or file to device.
+- Git Config, Pull (Force checkbox), All to stage, Push, Create Remote, Delete Remote.
+- MGit-compatible dialog field names and workflows, verified against the actual MGit version.
+- Commit/history/branch management.
+- Safe backup/confirmation before destructive operations and Force Pull.
+- Error handling, progress display, retry/resume and conflict resolution.
+
+PARTIAL / NEEDS TESTING
+- Android project configuration has been prepared, but no build has been run in this environment.
+- GitHub Actions workflow is prepared but has not been executed.
+- Gradle wrapper files are not included; initialize wrapper before command-line build.
